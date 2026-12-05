@@ -80,3 +80,8 @@ cd Frontend; npm start
 .\.venv\Scripts\pytest -v            # Full unit + integration suite
 .\.venv\Scripts\python -m Evaluation.runner
 ```
+
+<img width="1343" height="884" alt="image" src="https://github.com/user-attachments/assets/100cb638-6ca0-4d9d-8ef2-88ae7dccb975" />
+<img width="1393" height="888" alt="image" src="https://github.com/user-attachments/assets/0f450f94-16cb-4b01-b729-36dcd284d0f7" />
+
+
