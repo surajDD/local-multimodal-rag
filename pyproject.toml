@@ -1,0 +1,80 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-multimodal-rag"
+version = "0.1.0"
+description = "Production-oriented local-first multimodal RAG system for macOS (Apple Silicon) and Windows 11 (8GB+ RAM)"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.6.0",
+    "python-multipart>=0.0.12",
+    "sqlalchemy>=2.0.35",
+    "psycopg[binary]>=3.2.3",
+    "pgvector>=0.3.6",
+    "alembic>=1.14.0",
+    "redis>=5.2.0",
+    "celery>=5.4.0",
+    "argon2-cffi>=23.1.0",
+    "pyjwt>=2.9.0",
+    "httpx>=0.27.2",
+    "langchain-core>=0.3.0",
+    "langchain-community>=0.3.0",
+    "langgraph>=0.2.45",
+    "docling>=2.10.0",
+    "pymupdf>=1.24.10",
+    "pytesseract>=0.3.13",
+    "pillow>=11.0.0",
+    "python-docx>=1.1.0",
+    "openpyxl>=3.1.0",
+    "xlrd>=2.0.1",
+    "transformers>=4.46.0",
+    "torch>=2.4.0",
+    "sentence-transformers>=3.2.0",
+    "numpy>=1.26.0",
+    "psutil>=6.0.0",
+    "structlog>=24.4.0",
+    "email-validator>=2.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = [
+    "Api*",
+    "Cache*",
+    "Chunking*",
+    "Context*",
+    "Core*",
+    "Database*",
+    "Embedding*",
+    "Evaluation*",
+    "Guardrails*",
+    "Ingestion*",
+    "Reranking*",
+    "Retrieval*",
+    "Storage*",
+    "Workers*",
+    "llms*",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["Tests"]
+python_files = ["test_*.py"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "-ra --strict-markers"
+markers = [
+    "unit: Fast unit tests without external services",
+    "integration: Tests requiring PostgreSQL, Redis, or Ollama",
+    "slow: Tests loading ML models or running full document pipelines",
+]

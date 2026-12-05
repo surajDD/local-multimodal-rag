@@ -1,0 +1,13 @@
+{
+  "policy_version": "2026-12-01.1",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "notes": "Daily updatable guardrail policy overrides. Add newly observed misuse phrases, injection regexes, or blocked patterns without modifying code.",
+  "extra_blocked_query_phrases": [],
+  "extra_injection_regexes": [],
+  "extra_tool_hijack_regexes": [],
+  "extra_secret_leak_terms": [
+    "JWT_SECRET_KEY",
+    "DATABASE_URL",
+    "CELERY_BROKER_URL"
+  ]
+}

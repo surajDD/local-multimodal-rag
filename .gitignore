@@ -1,0 +1,27 @@
+# Environments & Secrets
+.env
+.venv/
+venv/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local storage & logs
+storage_data/
+logs/
+*.log
+.DS_Store
+
+# Evaluation outputs (keep report markdown if committed, ignore raw temp artifacts)
+Evaluation/artifacts/
+
+# Frontend build & dependencies
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.env

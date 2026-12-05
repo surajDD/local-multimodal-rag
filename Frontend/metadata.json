@@ -1,0 +1,6 @@
+{
+  "name": "Synthetix AI — Local RAG Workspace",
+  "description": "Document chat, local vector corpus management, and developer inference console powered by RAG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
