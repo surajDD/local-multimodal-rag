@@ -160,7 +160,7 @@ cd ..
 
 - **Terminal 1 — Celery Ingestion Worker:**
   ```bash
-  .venv/bin/celery -A Workers.celery_app worker --loglevel=info --concurrency=1
+  .venv/bin/celery -A Workers.celery_app worker --loglevel=info --concurrency=1 --pool=solo
   ```
 - **Terminal 2 — FastAPI Backend (`http://127.0.0.1:8000`):**
   ```bash

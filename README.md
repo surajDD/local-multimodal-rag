@@ -42,7 +42,7 @@ cp .env.example .env    # set JWT_SECRET_KEY
 cd Frontend && npm install && cd ..
 
 # Run (3 terminals):
-.venv/bin/celery -A Workers.celery_app worker --loglevel=info --concurrency=1
+.venv/bin/celery -A Workers.celery_app worker --loglevel=info --concurrency=1 --pool=solo
 .venv/bin/uvicorn Api.main:app --host 127.0.0.1 --port 8000
 cd Frontend && npm run dev
 ```
